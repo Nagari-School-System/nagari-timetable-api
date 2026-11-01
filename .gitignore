@@ -1,0 +1,38 @@
+﻿node_modules/
+dist/
+generated/
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+backups/
+.agents/
+.claude/
+.idea/
+.windsurf/
+.gitignore.backup-*
+
+# Local backups and temporary inspection files
+*.backup
+*.backup-*
+*.bak
+*.bak-*
+*.bak-*
+*.capacity-backup-*
+
+# Local backups and temporary inspection files
+*.backup
+*.backup-*
+*.bak
+*.bak-*
+*.bak-*
+*.capacity-backup-*
+
+# Local backups and temporary files
+*.backup
+*.backup-*
+*.bak
+*.bak-*
+*.capacity-backup-*
+*.publish-timeout-backup
